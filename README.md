@@ -26,3 +26,5 @@ I am woring currently on this will be ready by 1-2 week
 # MVP Architecture
 
 ![alt text](./readme-images/mvp-design.png)
+
+[@Dockerfile](./daemon/src/services/memory_service.ts#L20-L35)
