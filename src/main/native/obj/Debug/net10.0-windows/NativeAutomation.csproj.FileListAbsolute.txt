@@ -1,0 +1,15 @@
+C:\Users\TANMAY\This PC\Desktop\project-85\ai-os-mvp\src\main\native\bin\Debug\net10.0-windows\NativeAutomation.exe
+C:\Users\TANMAY\This PC\Desktop\project-85\ai-os-mvp\src\main\native\bin\Debug\net10.0-windows\NativeAutomation.deps.json
+C:\Users\TANMAY\This PC\Desktop\project-85\ai-os-mvp\src\main\native\bin\Debug\net10.0-windows\NativeAutomation.runtimeconfig.json
+C:\Users\TANMAY\This PC\Desktop\project-85\ai-os-mvp\src\main\native\bin\Debug\net10.0-windows\NativeAutomation.dll
+C:\Users\TANMAY\This PC\Desktop\project-85\ai-os-mvp\src\main\native\bin\Debug\net10.0-windows\NativeAutomation.pdb
+C:\Users\TANMAY\This PC\Desktop\project-85\ai-os-mvp\src\main\native\obj\Debug\net10.0-windows\NativeAutomation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\TANMAY\This PC\Desktop\project-85\ai-os-mvp\src\main\native\obj\Debug\net10.0-windows\NativeAutomation.AssemblyInfoInputs.cache
+C:\Users\TANMAY\This PC\Desktop\project-85\ai-os-mvp\src\main\native\obj\Debug\net10.0-windows\NativeAutomation.AssemblyInfo.cs
+C:\Users\TANMAY\This PC\Desktop\project-85\ai-os-mvp\src\main\native\obj\Debug\net10.0-windows\NativeAutomation.csproj.CoreCompileInputs.cache
+C:\Users\TANMAY\This PC\Desktop\project-85\ai-os-mvp\src\main\native\obj\Debug\net10.0-windows\NativeAutomation.sourcelink.json
+C:\Users\TANMAY\This PC\Desktop\project-85\ai-os-mvp\src\main\native\obj\Debug\net10.0-windows\NativeAutomation.dll
+C:\Users\TANMAY\This PC\Desktop\project-85\ai-os-mvp\src\main\native\obj\Debug\net10.0-windows\refint\NativeAutomation.dll
+C:\Users\TANMAY\This PC\Desktop\project-85\ai-os-mvp\src\main\native\obj\Debug\net10.0-windows\NativeAutomation.pdb
+C:\Users\TANMAY\This PC\Desktop\project-85\ai-os-mvp\src\main\native\obj\Debug\net10.0-windows\NativeAutomation.genruntimeconfig.cache
+C:\Users\TANMAY\This PC\Desktop\project-85\ai-os-mvp\src\main\native\obj\Debug\net10.0-windows\ref\NativeAutomation.dll
